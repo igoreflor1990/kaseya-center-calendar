@@ -60,173 +60,6 @@ TZOFFSETTO:-0500
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Tony Robbins
-DTSTART;TZID=America/New_York:20261105T101500
-DTEND;TZID=America/New_York:20261105T131500
-UID:aa9f2fa4de1ba1f3769a5cc3f58cda2bd508c79b@kaseyacenter.com
-DESCRIPTION:Unleash the Power Within\nTickets: https://www.tonyrobbins.com
- /events/unleash-the-power-within/upw-november-2026?CAMEFROM=CFC_601BISCAYN
- E_KCCOM&promo_id=kcdotcom&promo_name=tony-robbins_2026&promo_creative=butt
- on&promo_position=event_details\nMore info: https://www.kaseyacenter.com/e
- vents/detail/tony-robbins
-LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
-URL:https://www.kaseyacenter.com/events/detail/tony-robbins
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tony Robbins
-DTSTART;TZID=America/New_York:20261106T093000
-DTEND;TZID=America/New_York:20261106T123000
-UID:41b2fdc8cab924e10bc6a641fd832c60f8109867@kaseyacenter.com
-DESCRIPTION:Unleash the Power Within\nTickets: https://www.tonyrobbins.com
- /events/unleash-the-power-within/upw-november-2026?CAMEFROM=CFC_601BISCAYN
- E_KCCOM&promo_id=kcdotcom&promo_name=tony-robbins_2026&promo_creative=butt
- on&promo_position=event_details\nMore info: https://www.kaseyacenter.com/e
- vents/detail/tony-robbins
-LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
-URL:https://www.kaseyacenter.com/events/detail/tony-robbins
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tony Robbins
-DTSTART;TZID=America/New_York:20261107T081500
-DTEND;TZID=America/New_York:20261107T111500
-UID:1eb1c831406db632800cf3f58e9ed2705bc6c915@kaseyacenter.com
-DESCRIPTION:Unleash the Power Within\nTickets: https://www.tonyrobbins.com
- /events/unleash-the-power-within/upw-november-2026?CAMEFROM=CFC_601BISCAYN
- E_KCCOM&promo_id=kcdotcom&promo_name=tony-robbins_2026&promo_creative=butt
- on&promo_position=event_details\nMore info: https://www.kaseyacenter.com/e
- vents/detail/tony-robbins
-LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
-URL:https://www.kaseyacenter.com/events/detail/tony-robbins
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tony Robbins
-DTSTART;TZID=America/New_York:20261108T090000
-DTEND;TZID=America/New_York:20261108T120000
-UID:5fa9ec2eee579c1e497b467a4beea706ff25ddb9@kaseyacenter.com
-DESCRIPTION:Unleash the Power Within\nTickets: https://www.tonyrobbins.com
- /events/unleash-the-power-within/upw-november-2026?CAMEFROM=CFC_601BISCAYN
- E_KCCOM&promo_id=kcdotcom&promo_name=tony-robbins_2026&promo_creative=butt
- on&promo_position=event_details\nMore info: https://www.kaseyacenter.com/e
- vents/detail/tony-robbins
-LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
-URL:https://www.kaseyacenter.com/events/detail/tony-robbins
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Doja Cat
-DTSTART;TZID=America/New_York:20261111T193000
-DTEND;TZID=America/New_York:20261111T223000
-UID:23da3cf0d8a4512dba9eb0cc679033b3a3d0392c@kaseyacenter.com
-DESCRIPTION:Ma Vie World Tour\nTickets: https://www.ticketmaster.com/event
- /0D006339140D4C8B?CAMEFROM=CFC_601BISCAYNE_KCCOM&promo_id=kcdotcom&promo_n
- ame=doja-cat_2026&promo_creative=button&promo_position=event_details\nMore
-  info: https://www.kaseyacenter.com/events/detail/doja-cat-1
-LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
-URL:https://www.kaseyacenter.com/events/detail/doja-cat-1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Neighbourhood
-DTSTART;TZID=America/New_York:20261112T190000
-DTEND;TZID=America/New_York:20261112T220000
-UID:3b6e344c0801a7863637754ac4b42945a75d5203@kaseyacenter.com
-DESCRIPTION:The Wourld Tour\nTickets: https://www.ticketmaster.com/event/0
- D006449E4C49B80?CAMEFROM=CFC_601BISCAYNE_KCCOM&promo_id=kcdotcom&promo_nam
- e=the-neighbourhood_2026&promo_creative=button&promo_position=event_detail
- s\nMore info: https://www.kaseyacenter.com/events/detail/the-neighbourhood
- -1
-LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
-URL:https://www.kaseyacenter.com/events/detail/the-neighbourhood-1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cleveland Cavaliers vs Miami HEAT
-DTSTART;TZID=America/New_York:20261113T200000
-DTEND;TZID=America/New_York:20261113T230000
-UID:f213c4a478c71818afaeec1a7b579ea84d48a7ef@kaseyacenter.com
-DESCRIPTION:NBA Cup Group Play\nTickets: https://www.ticketmaster.com/even
- t/0D00650C8C17375F?CAMEFROM=CFC_HEAT_KCCOM&promo_id=kcdotcom&promo_name=on
- -sale&promo_creative=button&promo_position=event_details\nMore info: https
- ://www.kaseyacenter.com/events/detail/cleveland-cavaliers-vs-miami-heat-26
-LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
-URL:https://www.kaseyacenter.com/events/detail/cleveland-cavaliers-vs-miam
- i-heat-26
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Detroit Pistons vs Miami HEAT
-DTSTART;TZID=America/New_York:20261114T200000
-DTEND;TZID=America/New_York:20261114T230000
-UID:6611d600963e9608c73671225c8e2fdd413d031d@kaseyacenter.com
-DESCRIPTION:NBA Regular Season\nTickets: https://www.ticketmaster.com/even
- t/0D00650C8C1C376C?CAMEFROM=CFC_HEAT_KCCOM&promo_id=kcdotcom&promo_name=on
- -sale&promo_creative=button&promo_position=event_details\nMore info: https
- ://www.kaseyacenter.com/events/detail/detroit-pistons-vs-miami-heat-23
-LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
-URL:https://www.kaseyacenter.com/events/detail/detroit-pistons-vs-miami-he
- at-23
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Houston Rockets vs Miami HEAT
-DTSTART;TZID=America/New_York:20261116T193000
-DTEND;TZID=America/New_York:20261116T223000
-UID:d36f693706f704602ce6b2be33812ec948da6c04@kaseyacenter.com
-DESCRIPTION:NBA Regular Season\nTickets: https://www.ticketmaster.com/even
- t/0D00650C8E933B3A?CAMEFROM=CFC_HEAT_KCCOM&promo_id=kcdotcom&promo_name=on
- -sale&promo_creative=button&promo_position=event_details\nMore info: https
- ://www.kaseyacenter.com/events/detail/houston-rockets-vs-miami-heat-14
-LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
-URL:https://www.kaseyacenter.com/events/detail/houston-rockets-vs-miami-he
- at-14
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Milwaukee Bucks vs Miami HEAT
-DTSTART;TZID=America/New_York:20261118T190000
-DTEND;TZID=America/New_York:20261118T220000
-UID:67f74e5c64208830cc4f6c30a990bceec022237c@kaseyacenter.com
-DESCRIPTION:NBA Regular Season\nTickets: https://www.ticketmaster.com/even
- t/0D00650C8D3A38C3?CAMEFROM=CFC_HEAT_KCCOM&promo_id=kcdotcom&promo_name=on
- -sale&promo_creative=button&promo_position=event_details\nMore info: https
- ://www.kaseyacenter.com/events/detail/milwaukee-bucks-vs-miami-heat-19
-LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
-URL:https://www.kaseyacenter.com/events/detail/milwaukee-bucks-vs-miami-he
- at-19
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:John Summit
-DTSTART;TZID=America/New_York:20261120T200000
-DTEND;TZID=America/New_York:20261120T230000
-UID:e872e8998e90fb752999b51532781471fc44cf5d@kaseyacenter.com
-DESCRIPTION:CTRL Escape Tour\nTickets: https://www.ticketmaster.com/event/
- 0D0064B2B883819E?CAMEFROM=CFC_601BISCAYNE_KCCOM&promo_id=kcdotcom&promo_na
- me=john-summit_2026&promo_creative=button&promo_position=event_details\nMo
- re info: https://www.kaseyacenter.com/events/detail/john-summit
-LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
-URL:https://www.kaseyacenter.com/events/detail/john-summit
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:John Summit
-DTSTART;TZID=America/New_York:20261121T200000
-DTEND;TZID=America/New_York:20261121T230000
-UID:2884725d7fabefb7b1657312e55103536576a377@kaseyacenter.com
-DESCRIPTION:CTRL Escape Tour\nTickets: https://www.ticketmaster.com/event/
- 0D0064B2B883819E?CAMEFROM=CFC_601BISCAYNE_KCCOM&promo_id=kcdotcom&promo_na
- me=john-summit_2026&promo_creative=button&promo_position=event_details\nMo
- re info: https://www.kaseyacenter.com/events/detail/john-summit
-LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
-URL:https://www.kaseyacenter.com/events/detail/john-summit
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Oklahoma City Thunder vs Miami HEAT
-DTSTART;TZID=America/New_York:20261122T180000
-DTEND;TZID=America/New_York:20261122T210000
-UID:2553dfddf27298a625c5d4310f4913874d50e1bf@kaseyacenter.com
-DESCRIPTION:NBA Regular Season\nTickets: https://www.ticketmaster.com/even
- t/0D00650C8C8637E7?CAMEFROM=CFC_HEAT_KCCOM&promo_id=kcdotcom&promo_name=on
- -sale&promo_creative=button&promo_position=event_details\nMore info: https
- ://www.kaseyacenter.com/events/detail/oklahoma-city-thunder-vs-miami-heat-
- 9
-LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
-URL:https://www.kaseyacenter.com/events/detail/oklahoma-city-thunder-vs-mi
- ami-heat-9
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Atlanta Hawks vs Miami HEAT
 DTSTART;TZID=America/New_York:20261201T193000
 DTEND;TZID=America/New_York:20261201T223000
@@ -836,6 +669,18 @@ DESCRIPTION:The Lost Tour\nTickets: https://www.ticketmaster.com/event/0D0
  ore info: https://www.kaseyacenter.com/events/detail/phoebe-bridgers
 LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
 URL:https://www.kaseyacenter.com/events/detail/phoebe-bridgers
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Farruko
+DTSTART;TZID=America/New_York:20270514T200000
+DTEND;TZID=America/New_York:20270514T230000
+UID:f700c434eef89705b06b2ba2284161dcce622e5b@kaseyacenter.com
+DESCRIPTION:Resurge USA Tour 2027\nTickets: https://www.ticketmaster.com/e
+ vent/0D00656BFFD283C3?CAMEFROM=CFC_601BISCAYNE_KCCOM&promo_id=kcdotcom&pro
+ mo_name=farruko_2027&promo_creative=button&promo_position=event_details\nM
+ ore info: https://www.kaseyacenter.com/events/detail/farruko-3
+LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
+URL:https://www.kaseyacenter.com/events/detail/farruko-3
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Alejandro Sanz
