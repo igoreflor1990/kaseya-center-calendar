@@ -708,6 +708,19 @@ LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
 URL:https://www.kaseyacenter.com/events/detail/gente-de-zona
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:La Oreja de Van Gogh
+DTSTART;TZID=America/New_York:20270930T200000
+DTEND;TZID=America/New_York:20270930T230000
+UID:4ab5546cb990db258f3c6cdcd4fe28633a466633@kaseyacenter.com
+DESCRIPTION:Tantas Cosas Que Contar Tour\nTickets: https://www.ticketmaste
+ r.com/event/0D00657984AA2DED?CAMEFROM=CFC_601BISCAYNE_KCCOM&promo_id=kcdot
+ com&promo_name=la-oreja-de-van-gogh_2027&promo_creative=button&promo_posit
+ ion=event_details\nMore info: https://www.kaseyacenter.com/events/detail/l
+ a-oreja-de-van-gogh
+LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
+URL:https://www.kaseyacenter.com/events/detail/la-oreja-de-van-gogh
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:EROS RAMAZZOTTI
 DTSTART;TZID=America/New_York:20271008T200000
 DTEND;TZID=America/New_York:20271008T230000
