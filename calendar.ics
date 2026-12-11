@@ -222,6 +222,19 @@ URL:https://www.kaseyacenter.com/events/detail/chicago-bulls-vs-miami-heat
  -21
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Holiday Movie Night At Kaseya Center
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T220000
+UID:0ce1110b8ae748d0474ed02237fdfd3c0ffa3045@kaseyacenter.com
+DESCRIPTION:presented by Downtown Neighbors Alliance\nTickets: https://www
+ .universe.com/events/december-22-2026-movie-night-kaseya-center-tickets-RX
+ 09TY?utm_medium=internal&utm_source=kcdotcom&utm_campaign=dna-movie-night-
+ 2026&utm_content=event-page\nMore info: https://www.kaseyacenter.com/event
+ s/detail/holiday-event
+LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
+URL:https://www.kaseyacenter.com/events/detail/holiday-event
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Chicago Bulls vs Miami HEAT
 DTSTART;TZID=America/New_York:20261223T193000
 DTEND;TZID=America/New_York:20261223T223000
