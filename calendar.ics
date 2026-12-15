@@ -171,8 +171,8 @@ URL:https://www.kaseyacenter.com/events/detail/america-business-forum-1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Los Angeles Clippers vs Miami HEAT
-DTSTART;TZID=America/New_York:20261218T190000
-DTEND;TZID=America/New_York:20261218T220000
+DTSTART;TZID=America/New_York:20261218T200000
+DTEND;TZID=America/New_York:20261218T230000
 UID:1f5def2b4be8ae76111fcb2521cbfd42aa2c25a3@kaseyacenter.com
 DESCRIPTION:NBA Regular Season\nTickets: https://www.ticketmaster.com/even
  t/0D00650C8D3438B8?CAMEFROM=CFC_HEAT_KCCOM&promo_id=kcdotcom&promo_name=on
@@ -745,5 +745,18 @@ DESCRIPTION:UNA HISTORIA IMPORTANTE\nTickets: https://www.ticketmaster.com
  otti-3
 LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
 URL:https://www.kaseyacenter.com/events/detail/eros-ramazzotti-3
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gilberto Santa Rosa
+DTSTART;TZID=America/New_York:20271217T200000
+DTEND;TZID=America/New_York:20271217T230000
+UID:acfe8763973bc663181edb2668e48962df8bfeaa@kaseyacenter.com
+DESCRIPTION:La Media Vuelta Tour\nTickets: https://www.ticketmaster.com/ev
+ ent/0D00658BDC4E8E82?CAMEFROM=CFC_601BISCAYNE_KCCOM&promo_id=kcdotcom&prom
+ o_name=giberto-santa-rosa_2027&promo_creative=button&promo_position=event_
+ details\nMore info: https://www.kaseyacenter.com/events/detail/gilberto-sa
+ nta-rosa
+LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
+URL:https://www.kaseyacenter.com/events/detail/gilberto-santa-rosa
 END:VEVENT
 END:VCALENDAR
